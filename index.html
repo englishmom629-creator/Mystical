@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أكاديمية الإسبانية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>أكاديمية اللغة الإسبانية</h1>
+  </header>
+
+  <section class="upload-section">
+    <h2>أضف فيديو تعليمي</h2>
+    <textarea id="video-description" placeholder="وصف الفيديو (اختياري)"></textarea>
+    <input type="file" id="video-file" accept="video/*" />
+    <button id="upload-btn">رفع الفيديو</button>
+  </section>
+
+  <section class="videos-section">
+    <h2>فيديوهات تعليم اللغة الإسبانية</h2>
+    <div id="videos-container" class="videos-grid">
+      <!-- الفيديوهات تظهر هنا -->
+    </div>
+  </section>
+
+  <script src="academy.js"></script>
+</body>
+</html>

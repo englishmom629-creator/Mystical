@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>طلبات الصداقة</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #ffe6f0; /* خلفية بمبي فاتح */
+      margin: 0;
+      direction: rtl;
+    }
+
+    .friend-requests-container {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .request-card {
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .request-info {
+      display: flex;
+      align-items: center;
+    }
+
+    .request-info img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-left: 10px;
+    }
+
+    .request-actions button {
+      margin: 0 5px;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .accept-btn {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    .reject-btn {
+      background-color: #f44336;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="friend-requests-container">
+    <h2>طلبات الصداقة الواردة</h2>
+
+    <div class="request-card">
+      <div class="request-info">
+        <img src="user1.jpg" alt="User 1">
+        <span>سارة محمد</span>
+      </div>
+      <div class="request-actions">
+        <button class="accept-btn">قبول</button>
+        <button class="reject-btn">رفض</button>
+      </div>
+    </div>
+
+    <div class="request-card">
+      <div class="request-info">
+        <img src="user2.jpg" alt="User 2">
+        <span>الفرخة الفلاحي</span>
+      </div>
+      <div class="request-actions">
+        <button class="accept-btn">قبول</button>
+        <button class="reject-btn">رفض</button>
+      </div>
+    </div>
+
+    <div class="request-card">
+      <div class="request-info">
+        <img src="user3.jpg" alt="User 3">
+        <span>انا الدبابة</span>
+      </div>
+      <div class="request-actions">
+        <button class="accept-btn">قبول</button>
+        <button class="reject-btn">رفض</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
